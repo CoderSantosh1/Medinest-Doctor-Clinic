@@ -1,0 +1,281 @@
+{
+  "sections": {
+    "Header": {
+      "MediNestHeader1": {
+        "logoImage": "assets/logo/logo.svg",
+        "logoAlt": "MediNest Doctor Clinic",
+        "logoText": "MediNest",
+        "logoSub": "Doctor Clinic",
+        "menu": [
+          {
+            "label": "Home",
+            "href": "#home",
+            "name": "Home",
+            "url": "#home"
+          },
+          {
+            "label": "About Us",
+            "href": "#about",
+            "name": "About Us",
+            "url": "#about"
+          },
+          {
+            "label": "Services",
+            "href": "#services",
+            "name": "Services",
+            "url": "#services"
+          },
+          {
+            "label": "Why Choose Us",
+            "href": "#why",
+            "name": "Why Choose Us",
+            "url": "#why"
+          },
+          {
+            "label": "FAQs",
+            "href": "#faq",
+            "name": "FAQs",
+            "url": "#faq"
+          },
+          {
+            "label": "Contact Us",
+            "href": "#contact",
+            "name": "Contact Us",
+            "url": "#contact"
+          }
+        ],
+        "phone": "+100000000000",
+        "phoneHref": "tel:+100000000000",
+        "headerType": "sticky",
+        "topBar": {
+          "emergencyLabel": "Emergency Call",
+          "phone": "+100000000000",
+          "emailLabel": "Send Us Email",
+          "email": "info@xyz.com",
+          "locationLabel": "Our Location",
+          "address": "123 Health Avenue, New York, NY 10001"
+        },
+        "logo": "assets/logo/logo.svg"
+      }
+    },
+    "Banner": {
+      "MediNestBanner1": {
+        "id": "home",
+        "eyebrow": "DOCTOR CLINIC & HEALTH CARE",
+        "title": "Trusted Doctors,",
+        "titleHighlight": "Caring For Your Health",
+        "description": "Friendly consultations, careful diagnosis and clear treatment advice for every member of your family.",
+        "primaryButton": "Book Appointment",
+        "primaryHref": "#contact",
+        "secondaryButton": "Our Services",
+        "secondaryHref": "#services",
+        "image": "assets/img/banner.webp",
+        "imageAlt": "Doctor consulting a patient at the clinic desk"
+      }
+    },
+    "Features": {
+      "MediNestFeatures1": {
+        "icon": "Stethoscope",
+        "title": "Trusted Medical Care",
+        "items": [
+          {
+            "icon": "Headset",
+            "title": "Emergency",
+            "text": "Care Support",
+            "badge": "24/7"
+          },
+          {
+            "icon": "Calendar",
+            "title": "Easy",
+            "text": "Appointments"
+          },
+          {
+            "icon": "Shield",
+            "title": "Safe",
+            "text": "Clean Clinic"
+          },
+          {
+            "icon": "Heart",
+            "title": "Complete",
+            "text": "Health Care"
+          }
+        ]
+      }
+    },
+    "About": {
+      "MediNestAbout1": {
+        "eyebrow": "ABOUT US",
+        "title": "Your Trusted Partner in",
+        "titleHighlight": "Family Health & Care",
+        "description": "MediNest offers consultation, preventive checkups and ongoing treatment for children and adults. Our qualified doctors listen carefully, explain your options and follow up so you feel supported at every step.",
+        "image": "assets/img/about-main.webp",
+        "imageAlt": "Doctor talking with a patient in a treatment room",
+        "imageSecondary": "assets/img/about-side.webp",
+        "imageSecondaryAlt": "Clinic doctor with a stethoscope",
+        "stats": [
+          {
+            "icon": "Award",
+            "value": "15+",
+            "label": "Years Experience"
+          },
+          {
+            "icon": "Users",
+            "value": "10k+",
+            "label": "Patients Treated"
+          },
+          {
+            "icon": "UserCheck",
+            "value": "25+",
+            "label": "Expert Doctors"
+          }
+        ]
+      }
+    },
+    "Services": {
+      "MediNestServices1": {
+        "eyebrow": "OUR SERVICES",
+        "title": "Comprehensive",
+        "titleHighlight": "Medical Services",
+        "subtitle": "From everyday consultations to heart care and health checkups, we look after your whole family under one roof.",
+        "cardHref": "#contact",
+        "items": [
+          {
+            "title": "General Consultation",
+            "image": "assets/img/service-consultation.webp",
+            "alt": "Doctor advising a mother and child"
+          },
+          {
+            "title": "Heart Care",
+            "image": "assets/img/service-cardiology.webp",
+            "alt": "Doctor reviewing an ECG report"
+          },
+          {
+            "title": "Child Care",
+            "image": "assets/img/service-pediatrics.webp",
+            "alt": "Doctor examining a young boy"
+          },
+          {
+            "title": "Health Checkup",
+            "image": "assets/img/service-checkup.webp",
+            "alt": "Doctor checking a patient's blood pressure"
+          }
+        ]
+      }
+    },
+    "WhyChooseUs": {
+      "MediNestWhyChooseUs1": {
+        "eyebrow": "WHY CHOOSE US",
+        "title": "We Deliver Reliable",
+        "titleHighlight": "Patient Care",
+        "description": "With experienced doctors, short waiting times and a patient-first approach, we make sure your care is clear, safe and comfortable.",
+        "image": "assets/img/why-choose.webp",
+        "imageAlt": "Doctor visiting a smiling patient",
+        "points": [
+          {
+            "icon": "Award",
+            "title": "Experienced Doctors",
+            "description": "Qualified specialists across key areas."
+          },
+          {
+            "icon": "Clock",
+            "title": "Quick Appointments",
+            "description": "Simple booking and timely visits."
+          },
+          {
+            "icon": "ShieldCheck",
+            "title": "Patient Safety",
+            "description": "Hygienic rooms and careful protocols."
+          },
+          {
+            "icon": "Heart",
+            "title": "Complete Care",
+            "description": "Consultation, tests and follow-up together."
+          }
+        ]
+      }
+    },
+    "FAQ": {
+      "MediNestFAQ1": {
+        "eyebrow": "FAQS",
+        "title": "Frequently Asked",
+        "titleHighlight": "Questions",
+        "items": [
+          {
+            "question": "What services do you offer?",
+            "answer": "We offer general consultation, heart care, child care, preventive health checkups and follow-up treatment."
+          },
+          {
+            "question": "Do I need an appointment?",
+            "answer": "Appointments are recommended to reduce waiting time. Walk-in patients are seen based on doctor availability."
+          },
+          {
+            "question": "Do you handle emergencies?",
+            "answer": "Call us right away and our team will guide you. For life-threatening emergencies, contact your local emergency number."
+          },
+          {
+            "question": "What should I bring to my visit?",
+            "answer": "Bring a photo ID, previous prescriptions, test reports and a list of the medicines you take."
+          },
+          {
+            "question": "Do you treat both children and adults?",
+            "answer": "Yes. Our doctors care for patients of all ages, from infants to senior citizens."
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "MediNestContact1": {
+        "eyebrow": "CONTACT US",
+        "title": "Get in",
+        "titleHighlight": "Touch",
+        "description": "Have a question or want to book an appointment? Fill out the form below and our team will get back to you shortly.",
+        "firstNameLabel": "First Name *",
+        "lastNameLabel": "Last Name *",
+        "emailLabel": "Email *",
+        "phoneLabel": "Phone Number *",
+        "subjectLabel": "Subject *",
+        "messageLabel": "Message *",
+        "buttonText": "Send Message"
+      }
+    },
+    "Footer": {
+      "MediNestFooter1": {
+        "logo": "assets/logo/logo-white.svg",
+        "logoImage": "assets/logo/logo-white.svg",
+        "logoAlt": "MediNest Doctor Clinic",
+        "phone": "+100000000000",
+        "phoneHref": "tel:+100000000000",
+        "email": "info@xyz.com",
+        "emailHref": "mailto:info@xyz.com",
+        "address": "123 Health Avenue, New York, NY 10001",
+        "copyright": "Copyright © 2026. All rights reserved.",
+        "socialLinks": [
+          {
+            "icon": "facebook",
+            "label": "facebook",
+            "url": "https://facebook.com",
+            "href": "https://facebook.com"
+          },
+          {
+            "icon": "instagram",
+            "label": "instagram",
+            "url": "https://instagram.com",
+            "href": "https://instagram.com"
+          },
+          {
+            "icon": "youtube",
+            "label": "youtube",
+            "url": "https://youtube.com",
+            "href": "https://youtube.com"
+          },
+          {
+            "icon": "linkedin",
+            "label": "linkedin",
+            "url": "https://linkedin.com",
+            "href": "https://linkedin.com"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "key": "MediNestFeatures1",
+  "sectionType": "Features",
+  "folder": "features",
+  "name": "MediNestFeatures1",
+  "editorFields": [
+    "icon",
+    "title",
+    "items"
+  ],
+  "defaultContent": {
+    "icon": "Stethoscope",
+    "title": "Trusted Medical Care",
+    "items": [
+      {
+        "icon": "Headset",
+        "title": "Emergency",
+        "text": "Care Support",
+        "badge": "24/7"
+      },
+      {
+        "icon": "Calendar",
+        "title": "Easy",
+        "text": "Appointments"
+      },
+      {
+        "icon": "Shield",
+        "title": "Safe",
+        "text": "Clean Clinic"
+      },
+      {
+        "icon": "Heart",
+        "title": "Complete",
+        "text": "Health Care"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "key": "MediNestHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "MediNestHeader1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "logoText",
+    "topBar"
+  ],
+  "defaultContent": {
+    "logoImage": "assets/logo/logo.svg",
+    "logoAlt": "MediNest Doctor Clinic",
+    "logoText": "MediNest",
+    "logoSub": "Doctor Clinic",
+    "menu": [
+      {
+        "label": "Home",
+        "href": "#home",
+        "name": "Home",
+        "url": "#home"
+      },
+      {
+        "label": "About Us",
+        "href": "#about",
+        "name": "About Us",
+        "url": "#about"
+      },
+      {
+        "label": "Services",
+        "href": "#services",
+        "name": "Services",
+        "url": "#services"
+      },
+      {
+        "label": "Why Choose Us",
+        "href": "#why",
+        "name": "Why Choose Us",
+        "url": "#why"
+      },
+      {
+        "label": "FAQs",
+        "href": "#faq",
+        "name": "FAQs",
+        "url": "#faq"
+      },
+      {
+        "label": "Contact Us",
+        "href": "#contact",
+        "name": "Contact Us",
+        "url": "#contact"
+      }
+    ],
+    "phone": "+100000000000",
+    "phoneHref": "tel:+100000000000",
+    "headerType": "sticky",
+    "topBar": {
+      "emergencyLabel": "Emergency Call",
+      "phone": "+100000000000",
+      "emailLabel": "Send Us Email",
+      "email": "info@xyz.com",
+      "locationLabel": "Our Location",
+      "address": "123 Health Avenue, New York, NY 10001"
+    },
+    "logo": "assets/logo/logo.svg"
+  }
+}

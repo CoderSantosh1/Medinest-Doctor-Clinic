@@ -1,0 +1,45 @@
+{
+  "key": "MediNestWhyChooseUs1",
+  "sectionType": "WhyChooseUs",
+  "folder": "whychooseus",
+  "name": "MediNestWhyChooseUs1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "image",
+    "imageAlt",
+    "points"
+  ],
+  "defaultContent": {
+    "eyebrow": "WHY CHOOSE US",
+    "title": "We Deliver Reliable",
+    "titleHighlight": "Patient Care",
+    "description": "With experienced doctors, short waiting times and a patient-first approach, we make sure your care is clear, safe and comfortable.",
+    "image": "assets/img/why-choose.webp",
+    "imageAlt": "Doctor visiting a smiling patient",
+    "points": [
+      {
+        "icon": "Award",
+        "title": "Experienced Doctors",
+        "description": "Qualified specialists across key areas."
+      },
+      {
+        "icon": "Clock",
+        "title": "Quick Appointments",
+        "description": "Simple booking and timely visits."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Patient Safety",
+        "description": "Hygienic rooms and careful protocols."
+      },
+      {
+        "icon": "Heart",
+        "title": "Complete Care",
+        "description": "Consultation, tests and follow-up together."
+      }
+    ]
+  }
+}

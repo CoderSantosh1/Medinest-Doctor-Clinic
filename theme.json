@@ -1,0 +1,77 @@
+{
+  "key": "medinest-doctor-clinic-20261230000000",
+  "title": "MediNest Doctor Clinic",
+  "type": "Single Page Website",
+  "categorySlug": "healthcare",
+  "previewImage": "assets/preview.webp",
+  "image": "assets/preview.webp",
+  "previewDescription": "MediNest doctor clinic: consultation, heart care, child care and health checkups",
+  "pages": [
+    {
+      "id": "home",
+      "label": "Home",
+      "sections": [
+        "Header",
+        "Banner",
+        "Features",
+        "About",
+        "Services",
+        "WhyChooseUs",
+        "FAQ",
+        "Contact",
+        "Footer"
+      ],
+      "sectionType": "Home"
+    }
+  ],
+  "homeSectionOrder": [
+    "Header",
+    "Banner",
+    "Features",
+    "About",
+    "Services",
+    "WhyChooseUs",
+    "FAQ",
+    "Contact",
+    "Footer"
+  ],
+  "sectionVariants": {
+    "Header": "MediNestHeader1",
+    "Banner": "MediNestBanner1",
+    "Features": "MediNestFeatures1",
+    "About": "MediNestAbout1",
+    "Services": "MediNestServices1",
+    "WhyChooseUs": "MediNestWhyChooseUs1",
+    "FAQ": "MediNestFAQ1",
+    "Contact": "MediNestContact1",
+    "Footer": "MediNestFooter1"
+  },
+  "variables": {
+    "--blue-bg": "#0b3448",
+    "--hero-bg": "#062430",
+    "--font-body": "\"Figtree\", sans-serif",
+    "--font-sans": "var(--font-body)",
+    "--header-bg": "#ffffff",
+    "--color-text": "var(--secondary-text)",
+    "--font-serif": "var(--font-heading)",
+    "--hero-title": "#ffffff",
+    "--primary-bg": "#0f9d8a",
+    "--color-brand": "var(--primary-bg)",
+    "--font-button": "\"Figtree\", sans-serif",
+    "--header-text": "#0b3448",
+    "--font-heading": "\"Sora\", sans-serif",
+    "--primary-text": "#ffffff",
+    "--secondary-bg": "#ffffff",
+    "--color-bg-main": "var(--secondary-bg)",
+    "--color-heading": "var(--secondary-text)",
+    "--color-primary": "var(--primary-bg)",
+    "--secondary-text": "#0c2b3a",
+    "--primary-link-bg": "#0f9d8a",
+    "--color-text-light": "#33606f",
+    "--secondary-link-bg": "#0b3448",
+    "--primary-link-color": "#ffffff",
+    "--font-figtree": "\"Figtree\", sans-serif"
+  },
+  "order": 390,
+  "status": "Active"
+}

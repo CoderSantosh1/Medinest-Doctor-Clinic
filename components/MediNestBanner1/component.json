@@ -1,0 +1,31 @@
+{
+  "key": "MediNestBanner1",
+  "sectionType": "Banner",
+  "folder": "banner",
+  "name": "MediNestBanner1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "primaryButton",
+    "primaryHref",
+    "secondaryButton",
+    "secondaryHref",
+    "image",
+    "imageAlt"
+  ],
+  "defaultContent": {
+    "id": "home",
+    "eyebrow": "DOCTOR CLINIC & HEALTH CARE",
+    "title": "Trusted Doctors,",
+    "titleHighlight": "Caring For Your Health",
+    "description": "Friendly consultations, careful diagnosis and clear treatment advice for every member of your family.",
+    "primaryButton": "Book Appointment",
+    "primaryHref": "#contact",
+    "secondaryButton": "Our Services",
+    "secondaryHref": "#services",
+    "image": "assets/img/banner.webp",
+    "imageAlt": "Doctor consulting a patient at the clinic desk"
+  }
+}

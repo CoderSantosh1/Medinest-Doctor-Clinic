@@ -1,0 +1,44 @@
+{
+  "key": "MediNestAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "MediNestAbout1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "image",
+    "imageAlt",
+    "imageSecondary",
+    "imageSecondaryAlt",
+    "stats"
+  ],
+  "defaultContent": {
+    "eyebrow": "ABOUT US",
+    "title": "Your Trusted Partner in",
+    "titleHighlight": "Family Health & Care",
+    "description": "MediNest offers consultation, preventive checkups and ongoing treatment for children and adults. Our qualified doctors listen carefully, explain your options and follow up so you feel supported at every step.",
+    "image": "assets/img/about-main.webp",
+    "imageAlt": "Doctor talking with a patient in a treatment room",
+    "imageSecondary": "assets/img/about-side.webp",
+    "imageSecondaryAlt": "Clinic doctor with a stethoscope",
+    "stats": [
+      {
+        "icon": "Award",
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "icon": "Users",
+        "value": "10k+",
+        "label": "Patients Treated"
+      },
+      {
+        "icon": "UserCheck",
+        "value": "25+",
+        "label": "Expert Doctors"
+      }
+    ]
+  }
+}

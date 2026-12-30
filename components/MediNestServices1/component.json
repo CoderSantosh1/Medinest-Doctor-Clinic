@@ -1,0 +1,43 @@
+{
+  "key": "MediNestServices1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "MediNestServices1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "subtitle",
+    "cardHref",
+    "items"
+  ],
+  "defaultContent": {
+    "eyebrow": "OUR SERVICES",
+    "title": "Comprehensive",
+    "titleHighlight": "Medical Services",
+    "subtitle": "From everyday consultations to heart care and health checkups, we look after your whole family under one roof.",
+    "cardHref": "#contact",
+    "items": [
+      {
+        "title": "General Consultation",
+        "image": "assets/img/service-consultation.webp",
+        "alt": "Doctor advising a mother and child"
+      },
+      {
+        "title": "Heart Care",
+        "image": "assets/img/service-cardiology.webp",
+        "alt": "Doctor reviewing an ECG report"
+      },
+      {
+        "title": "Child Care",
+        "image": "assets/img/service-pediatrics.webp",
+        "alt": "Doctor examining a young boy"
+      },
+      {
+        "title": "Health Checkup",
+        "image": "assets/img/service-checkup.webp",
+        "alt": "Doctor checking a patient's blood pressure"
+      }
+    ]
+  }
+}

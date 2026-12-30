@@ -1,0 +1,39 @@
+{
+  "key": "MediNestFAQ1",
+  "sectionType": "FAQ",
+  "folder": "faq",
+  "name": "MediNestFAQ1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "items"
+  ],
+  "defaultContent": {
+    "eyebrow": "FAQS",
+    "title": "Frequently Asked",
+    "titleHighlight": "Questions",
+    "items": [
+      {
+        "question": "What services do you offer?",
+        "answer": "We offer general consultation, heart care, child care, preventive health checkups and follow-up treatment."
+      },
+      {
+        "question": "Do I need an appointment?",
+        "answer": "Appointments are recommended to reduce waiting time. Walk-in patients are seen based on doctor availability."
+      },
+      {
+        "question": "Do you handle emergencies?",
+        "answer": "Call us right away and our team will guide you. For life-threatening emergencies, contact your local emergency number."
+      },
+      {
+        "question": "What should I bring to my visit?",
+        "answer": "Bring a photo ID, previous prescriptions, test reports and a list of the medicines you take."
+      },
+      {
+        "question": "Do you treat both children and adults?",
+        "answer": "Yes. Our doctors care for patients of all ages, from infants to senior citizens."
+      }
+    ]
+  }
+}
